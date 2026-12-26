@@ -12,6 +12,7 @@ SPOTS = [
     (31, "Guincho", "23 min", 38.730, -9.473, "guincho"),
     (317, "Fonte da Telha (Costa da Caparica)", "25 min", 38.565, -9.195, "fonte_da_telha"),
     (185, "Lagoa de Albufeira", "36 min", 38.508, -9.178, "lagoa_de_albufeira"),
+    (501150, "Alcochete", "35 min", 38.756, -8.964, "alcochete"),
     (829734, "Lagoa de Óbidos", "1h23", 39.418, -9.218, "foz_do_arelho"),
     (39830, "Baleal - Peniche", "1h19", 39.373, -9.338, "baleal_bay"),
 ]
